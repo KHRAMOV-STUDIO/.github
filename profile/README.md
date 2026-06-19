@@ -14,7 +14,7 @@
 
 ## About
 
-**Khramov Studio** is a boutique software engineering consultancy specializing in platform engineering, distributed systems, cloud infrastructure, and AI-enabled products.
+**Khramov Studio** is a boutique software engineering consultancy specializing in platform engineering, distributed systems, cloud infrastructure, and AI integration services.
 
 We partner with SaaS companies, enterprise organizations, and technology-driven businesses that need senior engineering expertise beyond traditional software outsourcing. Our work spans custom software platforms, backend systems, cloud-native applications, and AI integrations — engineered for reliability and built to scale.
 
